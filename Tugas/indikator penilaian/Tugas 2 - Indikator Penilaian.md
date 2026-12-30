@@ -6,7 +6,7 @@
 | 2   | **Implementasi DDL**               | Mampu membuat database dan tabel menggunakan`CREATE`; menentukan tipe data, PK, FK, constraint, serta menggunakan `ALTER` dengan tepat. |  **25%** |
 | 3   | **Implementasi DML**               | Mampu menggunakan`INSERT`, `SELECT`, `UPDATE`, dan `DELETE` dengan benar serta menggunakan data yang sesuai dengan studi kasus.     |  **20%** |
 | 4   | **Query Kebutuhan Client**         | Query mampu menghasilkan informasi yang dibutuhkan client, termasuk penggunaan kondisi, pengurutan, dan`JOIN` antar tabel.                |  **20%** |
-| 5   | **Dokumentasi Implementasi**       | Dokumentasi tersusun dengan format kebutuhan/tujuan, query SQL, hasil eksekusi, dan penjelasan.                                             |  **10%** |
+| 5   | **Dokumentasi Implementasi**       | Dokumentasi tersusun dengan format kebutuhan/tujuan, query SQL, hasil eksekusi, dan penjelasan.                                             |  **20%** |
 |     | **TOTAL**                          |                                                                                                                                             | **100%** |
 
 ### Rubrik Interview Individu – 40%
